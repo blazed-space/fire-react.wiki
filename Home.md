@@ -1,0 +1,69 @@
+Welcome to the fire-react wiki!
+
+Here, you can find tutorials, guides, and learning resources to make the most out of your Fire/React template.
+
+Fire for React features:
+- [TailwindCSS](https://tailwindcss.com/)
+- Advanced HTML monolith boilerplate
+
+# Getting Started
+
+## Installing
+To install, first clone the fire-react repository:
+```sh
+git clone https://github.com/blazed-space/fire-react
+```
+Then, run the following command at the root of the directory:
+```sh
+npm install
+```
+
+## Live Development Server
+To run a local development server, first ensure you have NPM installed on your machine.
+Then, install the react-scripts package globally:
+
+```sh
+npm install -g react-scripts
+```
+
+Then, run the following command:
+
+```sh
+npm start
+```
+
+## Demo App
+View our live [demo app](https://fire-react.netlify.app/) to see what a newly installed Fire React boilerplate looks like.
+
+## Deploying
+To deploy to [Netlify](https://netlify.com/), simply create a new site using this repository as a template.
+Or, you may use the following button to deploy with one click:
+
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg "Deploy to Netlify")](https://app.netlify.com/start/deploy?repository=https://github.com/blazed-space/fire-react)
+
+# Get Involved
+If you would like to contribute to Fire for React, you are in luck, because this project is open source! We welcome all types of contributions, project management, development, and testing.
+
+## Project Management
+- Submit feature requests in the [Discussions](https://github.com/blazed-space/fire-react/discussions) section of this repo.
+- Join the [Blazed Development Group](https://www.facebook.com/groups/blzdev), and post directly to the group.
+
+## Development
+- Fix bugs found in the [Issues](https://github.com/blazed-space/fire-react/issues) section of this repo.
+- Submit an implementation of an approved feature request.
+To submit code: 
+1. Fork this repo.
+2. Commit your update.
+3. Submit Pull Request
+- Don't forget to [link PR to issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue) if you are solving one.
+- Enable the checkbox to [allow maintainer edits](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/allowing-changes-to-a-pull-request-branch-created-from-a-fork) so the branch can be updated for a merge. Once you submit your PR, a Blazed team member will review your proposal. We may ask questions or request for additional information.
+- We may ask for changes to be made before a PR can be merged, either using [suggested changes](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/incorporating-feedback-in-your-pull-request) or pull request comments. You can apply suggested changes directly through the UI. You can make any other changes in your fork, then commit them to your branch.
+- As you update your PR and apply changes, mark each conversation as [resolved](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/commenting-on-a-pull-request#resolving-conversations).
+- If you run into any merge issues, checkout this [git tutorial](https://github.com/skills/resolve-merge-conflicts) to help you resolve merge conflicts and other issues.
+4. Your PR is merged!
+Congratulations 🎉🎉 The Blazed Development Group thanks you ✨.
+Once your PR is merged, your contributions will be publicly visible on the [Fire React repo](https://github.com/blazed-space/fire-react).
+
+## Testing
+- If you come across a bug, fluke, or unsavory UX story; please do not hesitate to create a new [Issue](https://github.com/blazed-space/fire-react/issues/new). Of course, first check if the issue has already been raised by using the search feature.
+- If you would like to share your user experience story, even if it was purely positive, you may do so in the [Discussions](https://github.com/blazed-space/fire-react/discussions) section of this repo.
